@@ -1,0 +1,9 @@
+[meta]
+name = "PhysicsLoopHook"
+author = "achepta"
+version = "0.1.0"
+
+[script]
+module = "PhysicsLoopHook"
+exports = ["Export.as"]
+shared_exports = ["Shared.as"]
