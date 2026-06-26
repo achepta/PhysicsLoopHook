@@ -4,9 +4,9 @@ namespace PhysicsLoopHook {
     const int PHYSICS_STEP_HOOK_OFFSET = 12;
     const int PHYSICS_STEP_HOOK_PADDING = 3;
 #else
-    const string PHYSICS_STEP_HOOK_PATTERN = "F3 0F 10 4B 08 48 8B CF E8 ?? ?? ?? ?? 8B 54 24 40 48 8D 4C 24 30 E8 ?? ?? ?? ?? 48 8B 5C 24 60 48 83 C4 50 5F C3";
-    const int PHYSICS_STEP_HOOK_OFFSET = 27;
-    const int PHYSICS_STEP_HOOK_PADDING = 0;
+    const string PHYSICS_STEP_HOOK_PATTERN = "48 8B 4D 40 E8 ?? ?? ?? ?? 48 8B 4D 70 E8 ?? ?? ?? ?? 48 8B 9E D0 07 00 00 48 8B D1 48 8D 8D 20 01 00 00";
+    const int PHYSICS_STEP_HOOK_OFFSET = 18;
+    const int PHYSICS_STEP_HOOK_PADDING = 2;
 #endif
 
     class CallbackEntry {
